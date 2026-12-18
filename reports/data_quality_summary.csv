@@ -1,0 +1,2 @@
+rows,columns,missing_cells,duplicate_rows,target_majority_share_pct,target_distribution
+1000,21,0,0,70.0,good=700 (70.0%); bad=300 (30.0%)

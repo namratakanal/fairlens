@@ -1,0 +1,62 @@
+feature,mean_abs_shap
+credit_amount,0.11113
+duration,0.08813
+checking_status_no checking,0.06997
+checking_status_<0,0.03284
+credit_history_critical/other existing credit,0.02468
+savings_status_<100,0.02175
+num_dependents,0.01461
+checking_status_0<=X<200,0.01368
+age,0.01366
+savings_status_no known savings,0.01318
+installment_commitment,0.01107
+property_magnitude_no known property,0.00929
+purpose_used car,0.00859
+purpose_radio/tv,0.00836
+property_magnitude_real estate,0.00821
+employment_<1,0.00819
+purpose_new car,0.00801
+housing_rent,0.00749
+other_payment_plans_none,0.00699
+employment_4<=X<7,0.00668
+housing_own,0.00659
+credit_history_existing paid,0.00594
+personal_status_male single,0.00548
+personal_status_female div/dep/mar,0.00489
+own_telephone_none,0.00476
+other_payment_plans_bank,0.00426
+own_telephone_yes,0.00411
+employment_>=7,0.00401
+other_parties_guarantor,0.00353
+residence_since,0.00317
+existing_credits,0.00315
+credit_history_no credits/all paid,0.00309
+purpose_business,0.00286
+job_skilled,0.00265
+property_magnitude_life insurance,0.00256
+job_high qualif/self emp/mgmt,0.0025
+property_magnitude_car,0.00243
+purpose_furniture/equipment,0.00229
+employment_1<=X<4,0.00207
+housing_for free,0.00195
+other_parties_co applicant,0.00191
+credit_history_all paid,0.00185
+purpose_education,0.00155
+other_payment_plans_stores,0.0012
+other_parties_none,0.00109
+checking_status_>=200,0.00104
+savings_status_>=1000,0.001
+foreign_worker_yes,0.00098
+foreign_worker_no,0.00097
+personal_status_male mar/wid,0.00094
+job_unskilled resident,0.00088
+personal_status_male div/sep,0.0008
+purpose_repairs,0.00078
+employment_unemployed,0.00067
+savings_status_100<=X<500,0.00066
+credit_history_delayed previously,0.00053
+savings_status_500<=X<1000,0.00031
+purpose_other,0.0003
+job_unemp/unskilled non res,0.00022
+purpose_domestic appliance,0.0002
+purpose_retraining,6e-05

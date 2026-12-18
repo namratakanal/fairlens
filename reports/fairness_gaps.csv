@@ -1,0 +1,4 @@
+attribute,groups_compared,demographic_parity_difference,equal_opportunity_difference_tpr,fpr_difference,accuracy_difference,min_group_n,flag_over_0_10
+sex,female vs male,0.0643,0.025,0.1,0.0071,60,False
+age_under_30,30_plus vs under_30,0.0632,0.0714,0.0277,0.0906,69,False
+foreign_worker,no vs yes,0.2147,0.1136,0.4407,0.1402,9,True

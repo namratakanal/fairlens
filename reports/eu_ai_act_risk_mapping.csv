@@ -1,0 +1,5 @@
+use_case,is_this_project,eu_ai_act_category,basis,key_obligations
+credit_scoring,True,High-risk (Annex III),Annex III point 5(b): AI systems intended to evaluate creditworthiness / establish a credit score of natural persons,"Art. 9 risk management system; Art. 10 data and data governance (bias examination); Art. 11 technical documentation; Art. 12 record-keeping / logging; Art. 13 transparency and information to deployers; Art. 14 human oversight; Art. 15 accuracy, robustness and cybersecurity; Art. 26 deployer duties; Art. 27 fundamental-rights impact assessment where applicable (e.g. certain public deployers / credit scoring deployers); EU GDPR Art. 22 safeguards for solely automated decisions with legal or similarly significant effect"
+chatbot,False,Limited risk (transparency),Art. 50 transparency obligations for AI interacting with people,Art. 50 disclose AI interaction
+spam_filter,False,Minimal risk,No Annex III / Art. 50 trigger identified,Voluntary codes of conduct (Art. 95)
+social_scoring,False,Prohibited (Art. 5),Art. 5(1)(c) social scoring leading to detrimental treatment,Must not be placed on the market / used

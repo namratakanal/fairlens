@@ -1,0 +1,3 @@
+model,accuracy,roc_auc,precision_good,recall_good_tpr,f1_good,approval_rate_pred,tn,fp,fn,tp
+Logistic Regression,0.71,0.7524,0.7808,0.8143,0.7972,0.73,28,32,26,114
+Random Forest,0.755,0.786,0.7862,0.8929,0.8361,0.795,26,34,15,125

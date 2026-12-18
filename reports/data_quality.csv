@@ -1,0 +1,22 @@
+column,dtype,kind,missing,missing_pct,unique_values,constant,outliers_iqr,top_value,top_value_share_pct
+checking_status,str,categorical,0,0.0,4,False,,no checking,39.4
+duration,int64,numeric,0,0.0,33,False,70.0,24,18.4
+credit_history,str,categorical,0,0.0,5,False,,existing paid,53.0
+purpose,str,categorical,0,0.0,10,False,,radio/tv,28.0
+credit_amount,int64,numeric,0,0.0,921,False,72.0,1258,0.3
+savings_status,str,categorical,0,0.0,5,False,,<100,60.3
+employment,str,categorical,0,0.0,5,False,,1<=X<4,33.9
+installment_commitment,int64,numeric,0,0.0,4,False,0.0,4,47.6
+personal_status,str,categorical,0,0.0,4,False,,male single,54.8
+other_parties,str,categorical,0,0.0,3,False,,none,90.7
+residence_since,int64,numeric,0,0.0,4,False,0.0,4,41.3
+property_magnitude,str,categorical,0,0.0,4,False,,car,33.2
+age,int64,numeric,0,0.0,53,False,23.0,27,5.1
+other_payment_plans,str,categorical,0,0.0,3,False,,none,81.4
+housing,str,categorical,0,0.0,3,False,,own,71.3
+existing_credits,int64,numeric,0,0.0,4,False,6.0,1,63.3
+job,str,categorical,0,0.0,4,False,,skilled,63.0
+num_dependents,int64,numeric,0,0.0,2,False,155.0,1,84.5
+own_telephone,str,categorical,0,0.0,2,False,,none,59.6
+foreign_worker,str,categorical,0,0.0,2,False,,yes,96.3
+class,str,categorical,0,0.0,2,False,,good,70.0

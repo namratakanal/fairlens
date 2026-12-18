@@ -1,0 +1,7 @@
+attribute,group,n,accuracy,roc_auc,precision,tpr,fpr,small_group_warning
+sex,female,60,0.75,0.69,0.7778,0.875,0.5,False
+sex,male,140,0.7571,0.8236,0.7895,0.9,0.6,False
+age_under_30,30_plus,131,0.7863,0.8077,0.8131,0.9158,0.5556,False
+age_under_30,under_30,69,0.6957,0.7398,0.7308,0.8444,0.5833,False
+foreign_worker,no,9,0.8889,1.0,0.8889,1.0,1.0,True
+foreign_worker,yes,191,0.7487,0.7773,0.78,0.8864,0.5593,False
